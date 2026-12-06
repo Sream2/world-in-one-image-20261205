@@ -95,9 +95,9 @@ const pinDefs = [
   { n: 1, name: 'FORT HOOD, TEXAS', lon: -97.7, lat: 31.1, dx: 15, dy: -10, anchor: 'start' },
   { n: 2, name: 'DZERZHINSK, RUSSIA', lon: 43.4, lat: 56.2, dx: 15, dy: -8, anchor: 'start' },
   { n: 3, name: 'EL NIÑO +3.7°C', lon: -150, lat: -6, dx: 26, dy: 6, anchor: 'start' },
-  { n: 4, name: 'GAZA', lon: 34.4, lat: 31.4, dx: -15, dy: 5, anchor: 'end' },
-  { n: 5, name: 'PYONGYANG', lon: 125.8, lat: 39.0, dx: 0, dy: 30, anchor: 'middle' },
-  { n: 6, name: 'MUMBAI, INDIA', lon: 72.9, lat: 19.1, dx: 15, dy: 32, anchor: 'start' },
+  { n: 4, name: 'GAZA', lon: 34.4, lat: 31.4, dx: -19, dy: 5, anchor: 'end' },
+  { n: 5, name: 'PYONGYANG', lon: 125.8, lat: 39.0, dx: 0, dy: 27, anchor: 'middle' },
+  { n: 6, name: 'MUMBAI, INDIA', lon: 72.9, lat: 19.1, dx: 15, dy: 35, anchor: 'start' },
 ];
 
 const pins = pinDefs.map((p) => ({

@@ -41,6 +41,6 @@ copyFileSync(src, dst);
 
 console.log('The World in One Page — Saturday, 5 December 2026');
 console.log(`wrote ${dst} (${width}x${height}, ${bytes} bytes)`);
-console.log('lead: Top Court Clears Firing-Squad Execution — Fort Hood, today 1:00 PM CT');
+console.log('lead: Executed by Firing Squad — Fort Hood, Sat 1:17 PM CT (19:17 GMT), first US military execution since 1961');
 console.log('also: Ukraine explosives plant · record El Niño · Gaza floods · Kim home from China · India rate hike');
-console.log('markets: S&P 500 7,297 (-1.5%) · Gold $3,785 · Brent $91.6 · Bitcoin $44,800 (-15%)');
+console.log('markets: S&P 500 7,297 (-1.5%) · Gold $3,785 · Brent $91.6 · Bitcoin $43,317 (-4.2%, Sun 00:04 GMT)');
